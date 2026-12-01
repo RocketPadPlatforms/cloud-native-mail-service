@@ -1,6 +1,6 @@
 # Build the manager binary
 # Override BASE_IMAGE to build from another registry, e.g. docker.io/library/golang:1.27
-ARG BASE_IMAGE=golang:1.27@sha256:e519d3b0a5b285e5aa53ab9eef02bc6bbb9cb04608389b743a136a9ce75f0d1e
+ARG BASE_IMAGE=golang:1.27@sha256:6c84d962396dfb090cedb41e7ec9e9f979888641bb159a317a2bcb11c4f99bd5
 # The builder runs on the build platform and cross-compiles for TARGETARCH, so
 # multi-arch builds need no emulation.
 FROM --platform=$BUILDPLATFORM ${BASE_IMAGE} AS builder
